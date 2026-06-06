@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+
+# Environment
+.env
+
+# Coverage
+.coverage
+htmlcov/
+
+# ADK
+travel_assistant/.adk/
+
+# Database
+*.db
